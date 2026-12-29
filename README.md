@@ -2,8 +2,8 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=fathurwithyou&style=plastic)
 
-I study Informatics at Institut Teknologi Bandung and explore AI and machine learning.
-Most of my projects rebuild core systems from scratch to learn how they work.
+I'm an Informatics student at Institut Teknologi Bandung, and I build agentic AI systems.
+Lately, I've been really into Effect TS, distributed systems, microservices, and formal verification.
 
 ## Experience
 
