@@ -8,9 +8,9 @@ Most of my projects rebuild core systems from scratch to learn how they work.
 ## Experience
 
 - **Forward Deployed Engineer** at LatentSpace (YC S22), Jan 2027
-- **Forward Deployed Engineer** at Shopee, Oct 2026 to Dec 2026
+- **Forward Deployed Engineer Intern** at Shopee, Oct 2026 to Dec 2026
 - **Data Science Intern** at OCBC Indonesia, Jun 2026 to Aug 2026
-- **Part-time AI and Software Engineer** at Fata Organa, May 2025 to Feb 2026
+- **AI and Software Engineer** at Fata Organa, May 2025 to Feb 2026
 - **AI Engineer** at Legali AI, Sep 2025 to Oct 2025
 
 ## Selected projects
